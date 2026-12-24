@@ -15,7 +15,7 @@ GitHub bot in [Terra monorepo](https://github.com/terrapkg/packages).
 deno install
 
 # Run the bot
-deno start
+deno task start
 ```
 
 ## Docker
