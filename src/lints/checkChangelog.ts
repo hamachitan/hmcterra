@@ -16,7 +16,8 @@ export async function checkChangelog(
   const autoIndex = lines.findIndex((line) => line.trim() === "%autochangelog");
   if (autoIndex !== -1) {
     try {
-      const packager = await runRpmspec(specContent, "%{packager}");
+      const packager =
+        (await runRpmspec(specContent, "%{packager}\n")).split("\n")[0];
       if (packager === "(none)") return result;
 
       const versionRelease =

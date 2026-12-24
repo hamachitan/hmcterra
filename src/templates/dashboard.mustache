@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hamachitan dashboard and command manual">
+  <title>Hamachitan — dashboard &amp; manual</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+    body { max-width: 60rem; margin: auto; padding: 2rem 1.25rem; }
+    h1, h2, h3 { line-height: 1.3; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+    a { color: light-dark(#174caa, #93bcff); }
+    code { background: light-dark(#eef1f5, #252b35); padding: .15rem .35rem; border-radius: .3rem; overflow-wrap: anywhere; }
+    article { border-top: 1px solid light-dark(#d3d8df, #454c58); padding: .75rem 0; }
+    section { margin-top: 2.5rem; }
+    .muted { opacity: .8; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hamachitan</h1>
+    <p>Dashboard &amp; manual</p>
+    <nav aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#commands">Commands</a>
+      <a href="#automation">Automation</a>
+      <a href="/health">Health JSON</a>
+      <a href="/api/manual">Manual JSON</a>
+    </nav>
+  </header>
+  <main>
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>Version <code>{{version}}</code>.</p>
+      <h3>Enabled repositories</h3>
+      <ul>
+        {{#repositories}}
+        <li><a href="https://github.com/{{.}}">{{.}}</a></li>
+        {{/repositories}}
+      </ul>
+    </section>
+    <section id="commands">
+      <h2>Commands</h2>
+      <p>Write <code>@hamachitan &lt;command&gt;</code> or <code>hmct &lt;command&gt;</code> on a pull request comment or an issue comment.</p>
+      {{#commands}}
+      <article id="{{name}}">
+        <h3><code>{{usage}}</code></h3>
+        <p>{{description}}</p>
+        {{#hasAliases}}
+        <p>Aliases: {{#aliases}}<code>{{name}}</code>{{^last}}, {{/last}}{{/aliases}}</p>
+        {{/hasAliases}}
+        {{#flags}}
+        <p>Flag: <code>--{{name}}</code>{{#aliases}} / <code>-{{.}}</code>{{/aliases}}</p>
+        {{/flags}}
+      </article>
+      {{/commands}}
+      <h3>Examples</h3>
+      <ul>
+        <li><code>hmct help</code> — list commands.</li>
+        <li><code>hmct changelog --print Update to the latest version</code> — preview a changelog entry.</li>
+        <li><code>hmct fedora bash</code> — current Fedora branches and Rawhide, with Bodhi stable updates, successful Koji builds, and dist-git commits.</li>
+        <li><code>hmct fedora ^bash(-completion)?$</code> — list matches; select an exact name for details.</li>
+        <li><code>hmct fedora</code> — use the raw package name detected in an issue template.</li>
+      </ul>
+    </section>
+    <section id="automation">
+      <h2>Automation</h2>
+      <p>Enabled PR lints: {{#lints}}<code>{{name}}</code>{{^last}}, {{/last}}{{/lints}}.</p>
+    </section>
+  </main>
+  <footer class="muted">
+    <p><a href="https://docs.terrapkg.com/contributing/getting-started/">Contribute to Terra</a> · <a href="https://github.com/hamachitan/hmcterra">Bot source &amp; issues</a></p>
+  </footer>
+</body>
+</html>

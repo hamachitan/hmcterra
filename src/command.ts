@@ -4,6 +4,7 @@ import NosyncCommand from "./cmds/nosync.ts";
 import ChangelogCommand from "./cmds/changelog.ts";
 import BumpCommand from "./cmds/bump.ts";
 import HelpCommand from "./cmds/help.ts";
+import FedoraCommand from "./cmds/fedora.ts";
 
 export interface Command<Flags extends { [flag: string]: string[] }> {
   flags: Flags;
@@ -25,6 +26,7 @@ export const commands = {
   nosync: new NosyncCommand(),
   changelog: new ChangelogCommand(),
   bump: new BumpCommand(),
+  fedora: new FedoraCommand(),
   help,
   man: help,
 };

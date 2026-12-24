@@ -43,9 +43,10 @@ function makeContext({
   return { context, listMembers, get, createComment, update, lock };
 }
 
-const makeApp = () => ({
-  log: { info: vi.fn(), error: vi.fn(), warn: vi.fn() },
-}) as any;
+const makeApp = () =>
+  ({
+    log: { info: vi.fn(), error: vi.fn(), warn: vi.fn() },
+  }) as any;
 
 test("closes untyped issues opened by non-maintainers", async () => {
   const { context, createComment, update, lock } = makeContext();

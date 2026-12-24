@@ -9,18 +9,21 @@
     "npm:@eslint/js@^9.39.2": "9.39.4",
     "npm:@octokit/plugin-rest-endpoint-methods@17": "17.0.0_@octokit+core@7.0.6",
     "npm:@types/deno@^2.7.0": "2.7.0",
+    "npm:@types/mustache@^4.2.6": "4.2.6",
     "npm:@types/node@20": "20.19.43",
     "npm:@types/supertest@^6.0.3": "6.0.3",
-    "npm:@vitest/coverage-v8@^4.0.16": "4.1.9_vitest@4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_jiti@2.7.0_vite@8.0.16__@types+node@20.19.43__jiti@2.7.0",
+    "npm:@vitest/coverage-v8@^4.0.16": "4.1.9_vitest@4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_jiti@2.7.0_vite@8.0.16",
     "npm:eslint@^9.39.2": "9.39.4_jiti@2.7.0",
+    "npm:fast-xml-parser@^5.12.1": "5.12.1",
     "npm:globals@^16.5.0": "16.5.0",
     "npm:jiti@^2.6.1": "2.7.0",
+    "npm:mustache@^4.2.0": "4.2.0",
     "npm:nock@^14.0.5": "14.0.15",
     "npm:probot@13.4.5": "13.4.5",
     "npm:smee-client@2": "2.0.4",
-    "npm:typescript-eslint@^8.51.0": "8.61.0_eslint@9.39.4__jiti@2.7.0_typescript@5.9.3_jiti@2.7.0",
+    "npm:typescript-eslint@^8.51.0": "8.61.0_eslint@9.39.4_typescript@5.9.3_jiti@2.7.0",
     "npm:typescript@^5.9.3": "5.9.3",
-    "npm:vitest@^4.0.16": "4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_@vitest+coverage-v8@4.1.9_vite@8.0.16__@types+node@20.19.43__jiti@2.7.0_jiti@2.7.0"
+    "npm:vitest@^4.0.16": "4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_@vitest+coverage-v8@4.1.9_vite@8.0.16_jiti@2.7.0"
   },
   "jsr": {
     "@std/assert@1.0.19": {
@@ -89,7 +92,7 @@
         "tslib"
       ]
     },
-    "@eslint-community/eslint-utils@4.9.1_eslint@9.39.4__jiti@2.7.0_jiti@2.7.0": {
+    "@eslint-community/eslint-utils@4.9.1_eslint@9.39.4_jiti@2.7.0": {
       "integrity": "sha512-phrYmNiYppR7znFEdqgfWHXR6NCkZEK7hwWDHZUjit/2/U0r6XvkDl0SYnoM51Hq7FhCGdLDT6zxCCOY1hexsQ==",
       "dependencies": [
         "eslint",
@@ -203,6 +206,9 @@
         "@emnapi/runtime",
         "@tybys/wasm-util"
       ]
+    },
+    "@nodable/entities@3.1.0": {
+      "integrity": "sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ=="
     },
     "@octokit/auth-app@6.1.4": {
       "integrity": "sha512-QkXkSOHZK4dA5oUqY5Dk3S+5pN2s1igPjEASNQV8/vgJgW034fQWR16u7VsNOK/EljA00eyjYF5mWNxWKWhHRQ==",
@@ -937,7 +943,7 @@
         "import-in-the-middle"
       ]
     },
-    "@sentry/opentelemetry@8.55.2_@opentelemetry+api@1.9.1_@opentelemetry+context-async-hooks@1.30.1__@opentelemetry+api@1.9.1_@opentelemetry+core@1.30.1__@opentelemetry+api@1.9.1_@opentelemetry+instrumentation@0.57.2__@opentelemetry+api@1.9.1_@opentelemetry+sdk-trace-base@1.30.1__@opentelemetry+api@1.9.1_@opentelemetry+semantic-conventions@1.41.1": {
+    "@sentry/opentelemetry@8.55.2_@opentelemetry+api@1.9.1_@opentelemetry+context-async-hooks@1.30.1_@opentelemetry+core@1.30.1_@opentelemetry+instrumentation@0.57.2_@opentelemetry+sdk-trace-base@1.30.1_@opentelemetry+semantic-conventions@1.41.1": {
       "integrity": "sha512-pbhXi4cS1W4l392yEfIx3UD28OYAl9JkYOmh/Cpm6cPTtRMPxi3hWeujGbcXV9T/RkWYjqd+JdUDJjqsWSww9A==",
       "dependencies": [
         "@opentelemetry/api",
@@ -1029,6 +1035,9 @@
     "@types/ms@2.1.0": {
       "integrity": "sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA=="
     },
+    "@types/mustache@4.2.6": {
+      "integrity": "sha512-t+8/QWTAhOFlrF1IVZqKnMRJi84EgkIK5Kh0p2JV4OLywUvCwJPFxbJAl7XAow7DVIHsF+xW9f1MVzg0L6Szjw=="
+    },
     "@types/mysql@2.15.26": {
       "integrity": "sha512-DSLCOXhkvfS5WNNPbfn2KdICAmk8lLc+/PNvnPnF7gOdMZCxopXduqv0OQ13y/yA/zXTSikZZqVgybUxOEg6YQ==",
       "dependencies": [
@@ -1099,7 +1108,7 @@
         "@types/node"
       ]
     },
-    "@typescript-eslint/eslint-plugin@8.61.0_@typescript-eslint+parser@8.61.0__eslint@9.39.4___jiti@2.7.0__typescript@5.9.3__jiti@2.7.0_eslint@9.39.4__jiti@2.7.0_typescript@5.9.3_jiti@2.7.0": {
+    "@typescript-eslint/eslint-plugin@8.61.0_@typescript-eslint+parser@8.61.0_eslint@9.39.4_typescript@5.9.3_jiti@2.7.0": {
       "integrity": "sha512-bFNvl9ZczlVb+wR2Akszf3gHfKVj/8WanXaGJ3UstTA7brNKg0cNdk6X1Psu5V7MZ2oQtzZKOEzIUehaoxbDGw==",
       "dependencies": [
         "@eslint-community/regexpp",
@@ -1115,7 +1124,7 @@
         "typescript"
       ]
     },
-    "@typescript-eslint/parser@8.61.0_eslint@9.39.4__jiti@2.7.0_typescript@5.9.3_jiti@2.7.0": {
+    "@typescript-eslint/parser@8.61.0_eslint@9.39.4_typescript@5.9.3_jiti@2.7.0": {
       "integrity": "sha512-5B7PfA2e1NQGCnDHd/0lW7W3gvp3d59Ryw54FYO8Uswxo9f6ikw3AZV+Xj/TvpImmpsiYyUqAfhC6kJID1jF6w==",
       "dependencies": [
         "@typescript-eslint/scope-manager",
@@ -1149,7 +1158,7 @@
         "typescript"
       ]
     },
-    "@typescript-eslint/type-utils@8.61.0_eslint@9.39.4__jiti@2.7.0_typescript@5.9.3_jiti@2.7.0": {
+    "@typescript-eslint/type-utils@8.61.0_eslint@9.39.4_typescript@5.9.3_jiti@2.7.0": {
       "integrity": "sha512-TuBiQYIkd97yBfInHCTKVYMbX4kvEmpOEuixIuzCU9p8BGT1SfyyO0d0IfDMbPIHcjn/hWnusUX5e8v5Xg+X8A==",
       "dependencies": [
         "@typescript-eslint/types",
@@ -1179,7 +1188,7 @@
         "typescript"
       ]
     },
-    "@typescript-eslint/utils@8.61.0_eslint@9.39.4__jiti@2.7.0_typescript@5.9.3_jiti@2.7.0": {
+    "@typescript-eslint/utils@8.61.0_eslint@9.39.4_typescript@5.9.3_jiti@2.7.0": {
       "integrity": "sha512-3bzFt7ImFMW/jVYwJamDoe/dMOdFLSC6pom6rRjdh4SZJEYupyMzem8e7vKZLclLfpHjlwSAXOUxtKxGXUiLqA==",
       "dependencies": [
         "@eslint-community/eslint-utils",
@@ -1197,7 +1206,7 @@
         "eslint-visitor-keys@5.0.1"
       ]
     },
-    "@vitest/coverage-v8@4.1.9_vitest@4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_jiti@2.7.0_vite@8.0.16__@types+node@20.19.43__jiti@2.7.0": {
+    "@vitest/coverage-v8@4.1.9_vitest@4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_jiti@2.7.0_vite@8.0.16": {
       "integrity": "sha512-G9/lgqibheLVBDRuya45EbsEXTYcWoSG+TLg7i2axuzx0Eq62eXn+aWXyaVdV5vKvFSWd6ywcX8hA7la9Pvu8g==",
       "dependencies": [
         "@bcoe/v8-coverage",
@@ -1224,7 +1233,7 @@
         "tinyrainbow"
       ]
     },
-    "@vitest/mocker@4.1.9_vite@8.0.16__@types+node@20.19.43__jiti@2.7.0_@types+node@20.19.43_jiti@2.7.0": {
+    "@vitest/mocker@4.1.9_vite@8.0.16_@types+node@20.19.43_jiti@2.7.0": {
       "integrity": "sha512-EVkXzBjrPGM+cK8/ANWgBrkUCfJfb38/EfTSO8h7pWvKkyPkpWxvR7BkD2MyItMF62C97zAEoqdpUixwR/e+Rw==",
       "dependencies": [
         "@vitest/spy",
@@ -1316,6 +1325,9 @@
       "dependencies": [
         "color-convert"
       ]
+    },
+    "anynum@1.0.1": {
+      "integrity": "sha512-N6//FLET/tXYNM/F6ABca1oH6fWB+KlTt909Le28WMDBk8oaT4vY17DCrwg2MvmuqUKt3Ni4N5dGJ/EoBgcO6A=="
     },
     "argparse@2.0.1": {
       "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
@@ -1718,6 +1730,25 @@
     "fast-safe-stringify@2.1.1": {
       "integrity": "sha512-W+KJc2dmILlPplD/H4K9l9LcAHAfPtP6BY84uVLXQ6Evcz9Lcg33Y2z1IVblT6xdY54PXYVHEv+0Wpq8Io6zkA=="
     },
+    "fast-xml-builder@1.3.2": {
+      "integrity": "sha512-OX91VSlShLPDgRZV7tk/YQ4l8tT75QziF5Ixg8g4PFbCVPjuTWwN+yQfAxLJ0dufJpprdOd6HlM74Jhd39TcBQ==",
+      "dependencies": [
+        "path-expression-matcher",
+        "xml-naming"
+      ]
+    },
+    "fast-xml-parser@5.12.1": {
+      "integrity": "sha512-wR8dO/fx+z8C5exuem1e7BKOWvjsuzvjS/tvA/Xu3Z1zQqJGcXrPzXbcAiaMgp2KjreEROcTkmnnisrcmJ2hYQ==",
+      "dependencies": [
+        "@nodable/entities",
+        "fast-xml-builder",
+        "is-unsafe",
+        "path-expression-matcher",
+        "strnum",
+        "xml-naming"
+      ],
+      "bin": true
+    },
     "fdir@6.5.0_picomatch@4.0.4": {
       "integrity": "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==",
       "dependencies": [
@@ -1946,6 +1977,9 @@
     },
     "is-promise@4.0.0": {
       "integrity": "sha512-hvpoI6korhJMnej285dSg6nu1+e6uxs7zG3BYAm5byqDsgJNWwxzM6z6iZiAgQR4TJ30JmBTOwqZUw3WlyH3AQ=="
+    },
+    "is-unsafe@2.0.3": {
+      "integrity": "sha512-ZBllczCCO267vgdFb6Tq3pv+LhHaCiGMdr+ZsuL+OopruAg7S+3ZDs1vD0RPC0uSrkjzbraxaGjtX1YBxjPeFQ=="
     },
     "isexe@2.0.0": {
       "integrity": "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw=="
@@ -2235,6 +2269,10 @@
     "ms@2.1.3": {
       "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="
     },
+    "mustache@4.2.0": {
+      "integrity": "sha512-71ippSywq5Yb7/tVYyGbkBggbU8H3u5Rz56fH60jGFgr8uHwxs+aSKeqmluIVzM0m0kB7xQjKS6qPfd0b2ZoqQ==",
+      "bin": true
+    },
     "nanoid@3.3.12": {
       "integrity": "sha512-ZB9RH/39qpq5Vu6Y+NmUaFhQR6pp+M2Xt76XBnEwDaGcVAqhlvxrl3B2bKS5D3NH3QR76v3aSrKaF/Kiy7lEtQ==",
       "bin": true
@@ -2349,6 +2387,9 @@
     },
     "path-exists@4.0.0": {
       "integrity": "sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w=="
+    },
+    "path-expression-matcher@1.6.2": {
+      "integrity": "sha512-enSlaiat05iasnzmgNxRj8reFdj3puY2QpNgP1aPIaVfT6nn9ICuPoFlKHk8EN22HcwewshO+mN2DGbkCEOtqQ=="
     },
     "path-key@3.1.1": {
       "integrity": "sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q=="
@@ -2772,6 +2813,12 @@
     "strip-json-comments@5.0.3": {
       "integrity": "sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw=="
     },
+    "strnum@2.5.1": {
+      "integrity": "sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA==",
+      "dependencies": [
+        "anynum"
+      ]
+    },
     "supports-color@7.2.0": {
       "integrity": "sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==",
       "dependencies": [
@@ -2832,7 +2879,7 @@
         "mime-types@3.0.2"
       ]
     },
-    "typescript-eslint@8.61.0_eslint@9.39.4__jiti@2.7.0_typescript@5.9.3_jiti@2.7.0": {
+    "typescript-eslint@8.61.0_eslint@9.39.4_typescript@5.9.3_jiti@2.7.0": {
       "integrity": "sha512-8y31Rd0eGTrDKqhy6vT0HtzhN+YLjQizwX3aA3hPXP/ynSfnrBXcQY5IzsP9/DM7+klX4IUncZZjkchP0z+rUw==",
       "dependencies": [
         "@typescript-eslint/eslint-plugin",
@@ -2904,7 +2951,7 @@
       ],
       "bin": true
     },
-    "vitest@4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_@vitest+coverage-v8@4.1.9_vite@8.0.16__@types+node@20.19.43__jiti@2.7.0_jiti@2.7.0": {
+    "vitest@4.1.9_@opentelemetry+api@1.9.1_@types+node@20.19.43_@vitest+coverage-v8@4.1.9_vite@8.0.16_jiti@2.7.0": {
       "integrity": "sha512-nE3/LEyc0z87uHYLZebqCUOaJr2hdtuPp7BQ4BosVFnfltxgAvMG08NyrSGlPpOUWvR27c5flSmYFTNr78L9GQ==",
       "dependencies": [
         "@opentelemetry/api",
@@ -2959,6 +3006,9 @@
     "wrappy@1.0.2": {
       "integrity": "sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ=="
     },
+    "xml-naming@0.3.1": {
+      "integrity": "sha512-EJ9yNAfjrIz2z7chbVlj4CD3HkPxXNPD6U6LzhKEfIFlRmEHtl7CN6C0qdPGL4hplTuj2wePPgIZN8aklE/2Og=="
+    },
     "yocto-queue@0.1.0": {
       "integrity": "sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q=="
     }
@@ -2978,12 +3028,15 @@
         "npm:@eslint/js@^9.39.2",
         "npm:@octokit/plugin-rest-endpoint-methods@17",
         "npm:@types/deno@^2.7.0",
+        "npm:@types/mustache@^4.2.6",
         "npm:@types/node@20",
         "npm:@types/supertest@^6.0.3",
         "npm:@vitest/coverage-v8@^4.0.16",
         "npm:eslint@^9.39.2",
+        "npm:fast-xml-parser@^5.12.1",
         "npm:globals@^16.5.0",
         "npm:jiti@^2.6.1",
+        "npm:mustache@^4.2.0",
         "npm:nock@^14.0.5",
         "npm:probot@13.4.5",
         "npm:smee-client@2",

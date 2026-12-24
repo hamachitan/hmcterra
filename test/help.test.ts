@@ -8,6 +8,7 @@ test("help lists all commands and usages", async () => {
   expect(result).toContain("`nosync [branch...]`");
   expect(result).toContain("`changelog [--print|-p] <message>`");
   expect(result).toContain("`bump`");
+  expect(result).toContain("`fedora [package-name|regex]`");
   expect(result).toContain("`help`");
   expect(result).toContain("Aliases: `man`");
 });
