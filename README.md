@@ -2,6 +2,12 @@
 
 GitHub bot in [Terra monorepo](https://github.com/terrapkg/packages).
 
+## Website
+
+- Dashboard: https://hamachitan.terrapkg.com
+- Health: https://hamachitan.terrapkg.com/health
+- JSON Manual: https://hamachitan.terrapkg.com/api/health
+
 ## Setup
 
 ```sh

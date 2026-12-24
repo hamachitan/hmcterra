@@ -17,7 +17,9 @@ import { getSyncLabels } from "./utils/syncsCache.ts";
 import { ciLints } from "./ci_linting.ts";
 import { tailMatchingLines } from "./utils/logReader.ts";
 import { Buffer } from "node:buffer";
-import process from "node:process";
+
+import { getServedRepositories } from "./config.ts";
+import { registerDashboard } from "./dashboard.ts";
 
 export async function handlePullRequestAutolabel(
   context: Context<"pull_request">,
@@ -363,17 +365,10 @@ export default (
   app: Probot,
   { getRouter }: ApplicationFunctionOptions = {},
 ) => {
-  const isServeRepo = (repo: string) =>
-    repo ===
-      ((process.env["NODE_ENV"] === "production")
-        ? "terrapkg/packages"
-        : "hamachitan/terra-test");
+  const isServeRepo = (repo: string) => getServedRepositories().includes(repo);
 
   if (getRouter) {
-    const router = getRouter("/");
-    router.get("/health", (_, res) => {
-      res.json({ version });
-    });
+    registerDashboard(getRouter, version);
   }
 
   app.on(["pull_request.opened", "pull_request.reopened"], async (context) => {
