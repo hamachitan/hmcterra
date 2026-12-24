@@ -118,7 +118,7 @@ test("regex returns matches, hiding large lists without doing per-package lookup
   const result = await command.exec(context(), app(), ["^bash-"]);
   expect(result).toContain("<details>");
   expect(result).toContain("</details>");
-  expect(result).toContain("first 50 matches");
+  expect(result).toContain("first 20 matches");
   expect(result).toContain("/rpms/bash-0");
   expect(result).not.toContain("/rpms/bash-50");
   expect(rpcCalls.map(({ method }) => method)).toEqual([
