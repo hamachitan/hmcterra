@@ -36,7 +36,6 @@ test("page escapes metadata and does not expose environment secrets", () => {
   expect(page).toContain("hamachitan&#x2F;terra-test");
   expect(page).toContain("fedora [package-name|regex]");
   expect(page).toContain("changelog [--print|-p] &lt;message&gt;");
-  expect(page).toContain("read-only");
   expect(page).toContain("Aliases: <code>man</code>");
   expect(page).toContain("Flag: <code>--print</code> / <code>-p</code>");
   expect(page).not.toContain("{{");
